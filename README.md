@@ -1,7 +1,7 @@
 # AutoX -- Design Patterns (MCLDP)
 **ABDELHAMID MEHRI UNIVERSITY  CONSTANTINE 2**\
 **Faculty of New Technologies of Information and Communication (NTIC)**\
-**TLSI Department**
+**TLSI Department**\
 **Laboratory Work 01 -- Master 1 Software Engineering**\
 **Academic Year:** 2026--2027\
 **Group:** 3\
