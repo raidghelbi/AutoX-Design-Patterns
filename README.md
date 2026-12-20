@@ -199,19 +199,7 @@ The examples use demonstration data and simplified permission rules.
 They do not connect to the AutoX database or replace the authorization
 rules of the Django backend.
 
-## 8. Report
-
-The accompanying report, `AutoX_Report_2.pdf`, presents:
-
--   The AutoX application and its technologies.
--   The Django MVT architecture used by the application.
--   The motivation and justification for each selected design pattern.
--   UML class diagrams.
--   Python implementations.
--   A discussion of how each pattern could potentially be integrated
-    into the Django architecture.
-
-## 9. Important Note
+## 8. Important Note
 
 This laboratory work focuses on demonstrating the structure and behavior
 of the three selected design patterns. The Python files in `patterns/`
